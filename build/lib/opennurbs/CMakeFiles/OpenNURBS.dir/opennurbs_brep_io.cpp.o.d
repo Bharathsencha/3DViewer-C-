@@ -1,0 +1,4 @@
+lib/opennurbs/CMakeFiles/OpenNURBS.dir/opennurbs_brep_io.cpp.o: \
+ /home/bharath/Desktop/3D\ Viewer\ C++/lib/opennurbs/opennurbs_brep_io.cpp \
+ /usr/include/stdc-predef.h \
+ /home/bharath/Desktop/3D\ Viewer\ C++/lib/opennurbs/opennurbs.h

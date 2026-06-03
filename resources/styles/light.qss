@@ -1,0 +1,47 @@
+/* Light Theme (Basic Implementation) */
+QMainWindow { background: #f8fafc; }
+* { font-family: 'Inter', 'Segoe UI', 'Roboto', sans-serif; }
+
+QToolTip {
+    background: #ffffff;
+    color: #1e293b;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+QInputDialog, QDialog {
+    background: #ffffff;
+    color: #1e293b;
+}
+
+QInputDialog QLineEdit {
+    background: #f1f5f9;
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+QInputDialog QPushButton, QDialog QPushButton {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+QInputDialog QPushButton:hover, QDialog QPushButton:hover {
+    background: #2563eb;
+}
+
+QInputDialog QLabel, QDialog QLabel {
+    color: #1e293b;
+}
+
+QFileDialog {
+    background: #ffffff;
+    color: #1e293b;
+}

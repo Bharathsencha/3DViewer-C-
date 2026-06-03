@@ -1,0 +1,196 @@
+{
+	"BUILD_DIR" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib/zlib_autogen",
+	"CMAKE_BINARY_DIR" : "/home/bharath/Desktop/3D Viewer C++/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/CMakeLists.txt",
+		"/home/bharath/Desktop/3D Viewer C++/build/CMakeFiles/3.28.3/CMakeCCompiler.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeCInformation.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake",
+		"/usr/share/cmake-3.28/Modules/Compiler/GNU-C.cmake",
+		"/usr/share/cmake-3.28/Modules/Compiler/GNU.cmake",
+		"/usr/share/cmake-3.28/Modules/Platform/Linux-GNU-C.cmake",
+		"/usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake",
+		"/usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/bharath/Desktop/3D Viewer C++",
+	"DEP_FILE" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib/zlib_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "zlib_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/crc32.h",
+			"Mu",
+			"EWIEGA46WW/moc_crc32.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/deflate.h",
+			"Mu",
+			"EWIEGA46WW/moc_deflate.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/inffast.h",
+			"Mu",
+			"EWIEGA46WW/moc_inffast.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/inffixed.h",
+			"Mu",
+			"EWIEGA46WW/moc_inffixed.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/inflate.h",
+			"Mu",
+			"EWIEGA46WW/moc_inflate.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/inftrees.h",
+			"Mu",
+			"EWIEGA46WW/moc_inftrees.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/trees.h",
+			"Mu",
+			"EWIEGA46WW/moc_trees.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/zconf.h",
+			"Mu",
+			"EWIEGA46WW/moc_zconf.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/zlib.h",
+			"Mu",
+			"EWIEGA46WW/moc_zlib.cpp",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/zutil.h",
+			"Mu",
+			"EWIEGA46WW/moc_zutil.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib/zlib_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib/zlib_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [ "MY_ZCALLOC", "Z_PREFIX" ],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib",
+		"/usr/include/c++/13",
+		"/usr/include/x86_64-linux-gnu/c++/13",
+		"/usr/include/c++/13/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/13/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_GADGET_EXPORT",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-std=gnu++17",
+		"-dM",
+		"-E",
+		"-c",
+		"/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib/zlib_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 8,
+	"PARSE_CACHE_FILE" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib/CMakeFiles/zlib_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 4,
+	"SETTINGS_FILE" : "/home/bharath/Desktop/3D Viewer C++/build/lib/opennurbs/zlib/CMakeFiles/zlib_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/adler32.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/compress.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/crc32.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/deflate.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/infback.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/inffast.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/inflate.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/inftrees.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/trees.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/uncompr.c",
+			"Mu",
+			null
+		],
+		[
+			"/home/bharath/Desktop/3D Viewer C++/lib/opennurbs/zlib/zutil.c",
+			"Mu",
+			null
+		]
+	],
+	"VERBOSITY" : 0
+}

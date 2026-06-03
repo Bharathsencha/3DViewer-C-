@@ -1,0 +1,5 @@
+lib/opennurbs/CMakeFiles/OpenNURBS.dir/opennurbs_bezier.cpp.o: \
+ /home/bharath/Desktop/3D\ Viewer\ C++/lib/opennurbs/opennurbs_bezier.cpp \
+ /usr/include/stdc-predef.h \
+ /home/bharath/Desktop/3D\ Viewer\ C++/lib/opennurbs/opennurbs.h \
+ /usr/include/c++/13/vector

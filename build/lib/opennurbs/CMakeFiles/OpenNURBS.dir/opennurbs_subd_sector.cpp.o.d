@@ -1,0 +1,5 @@
+lib/opennurbs/CMakeFiles/OpenNURBS.dir/opennurbs_subd_sector.cpp.o: \
+ /home/bharath/Desktop/3D\ Viewer\ C++/lib/opennurbs/opennurbs_subd_sector.cpp \
+ /usr/include/stdc-predef.h \
+ /home/bharath/Desktop/3D\ Viewer\ C++/lib/opennurbs/opennurbs.h \
+ /home/bharath/Desktop/3D\ Viewer\ C++/lib/opennurbs/opennurbs_subd_data.h
